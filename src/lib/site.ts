@@ -114,8 +114,8 @@ export const featuredWorkshops = [
   },
   {
     title: "Generative AI for Civic Good",
-    date: "To be announced",
-    time: "To be announced",
+    date: "21-22 November 2026",
+    time: "09:00 PM PKT",
     speaker: "Muhammad Sufyan Jura",
     description:
       "Learn how AI can support public-service information, citizen queries, complaint categorization, and community support through prompt engineering and a hands-on mini-demo.",
@@ -123,9 +123,9 @@ export const featuredWorkshops = [
   },
   {
     title: "Open Data for Public Impact",
-    date: "To be announced",
-    time: "To be announced",
-    speaker: "Speaker announcement pending",
+    date: "27 November 2026",
+    time: "09:00 PM PKT",
+    speaker: "Sibha Amjad",
     description:
       "Find, clean, and interpret public datasets to create useful insights about education, transport, sanitation, and public services.",
     image: "/images/workshops/Open Data for Public Impact.jpg",
@@ -141,9 +141,9 @@ export const featuredWorkshops = [
   },
   {
     title: "Build AI Chatbots for Citizens",
-    date: "To be announced",
-    time: "To be announced",
-    speaker: "Speaker announcement pending",
+    date: "22 November 2026",
+    time: "05:00 PM PKT",
+    speaker: "Muhammad Sufyan Jura",
     description:
       "Create a basic chatbot for public information, education opportunities, or community services while exploring Urdu and English support and inaccurate answers.",
     image: "/images/workshops/Build AI Chatbots for Citizens.jpg",
