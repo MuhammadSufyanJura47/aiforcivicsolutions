@@ -306,12 +306,12 @@ export const featuredSpeakers = [
     image: "/images/speakers/speaker2.png",
   },
   {
-    name: "Speaker Announcement Pending",
+    name: "Sibha Amjad",
     role: "Guest Speaker",
-    organization: "To be announced",
-    session: "Session details to be announced",
-    email: "",
-    linkedin: "",
+    organization: "CODELOGIX Solutions",
+    session: "Open Data for Public Impact",
+    email: "sibhaamjad@icloud.com",
+    linkedin: "https://www.linkedin.com/in/sibha-amjad/",
     image: "/images/speakers/speaker-03.jpg",
   },
   {
