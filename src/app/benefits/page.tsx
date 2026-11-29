@@ -58,11 +58,8 @@ export default function BenefitsPage() {
           <div className="benefits-highlight-card">
             <div>
               <span className="section-eyebrow">Hackathon rewards</span>
-              <h3>Prize Pool: TBD</h3>
-              <p>
-                Prize details will be announced by the organizers when they are
-                confirmed.
-              </p>
+              <h3>DataCamp Subscription</h3>
+              <p>Winners will receive a DataCamp subscription.</p>
             </div>
             <div>
               <span className="section-eyebrow">Recognition</span>
@@ -78,9 +75,9 @@ export default function BenefitsPage() {
             <h3>What should you expect?</h3>
             <p>
               Expect a chance to learn, collaborate, and work on a project.
-              Specific prizes, certificates, internships, mentorship
-              commitments, or other rewards should only be considered
-              confirmed if the organizers announce them officially.
+              Additional prizes, certificates, internships, mentorship
+              commitments, or other rewards will be announced by the
+              organizers.
             </p>
             <div className="section-action">
               <Link href="/apply" className="btn btn-primary">Apply Now</Link>
