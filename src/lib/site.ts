@@ -141,7 +141,7 @@ export const featuredWorkshops = [
   },
   {
     title: "Build AI Chatbots for Citizens",
-    date: "22 November 2026",
+    date: "29 November 2026",
     time: "05:00 PM PKT",
     speaker: "Muhammad Sufyan Jura",
     description:
@@ -159,9 +159,9 @@ export const featuredWorkshops = [
   },
   {
     title: "Responsible AI, Privacy & Digital Trust",
-    date: "To be announced",
-    time: "To be announced",
-    speaker: "Speaker announcement pending",
+    date: "29 November 2026",
+    time: "09:00 PM PKT",
+    speaker: "Irfan Ali Lashari",
     description:
       "Understand bias, hallucinations, personal-data protection, cybersecurity, and responsible AI practices for tools that may affect citizens.",
     image: "/images/workshops/Responsible AI, Privacy & Digital Trust.jpg",
@@ -232,12 +232,6 @@ export const benefits = [
     description:
       "Build confidence, connections and a portfolio while solving a real civic challenge.",
     icon: "trophy",
-  },
-  {
-    title: "Internship opportunities",
-    description:
-      "Build confidence, connections and a portfolio while solving a real civic challenge.",
-    icon: "briefcase-business",
   },
   {
     title: "Portfolio projects",
@@ -315,12 +309,12 @@ export const featuredSpeakers = [
     image: "/images/speakers/speaker-03.jpg",
   },
   {
-    name: "Speaker Announcement Pending",
+    name: "Irfan Ali Lashari",
     role: "Guest Speaker",
-    organization: "To be announced",
-    session: "Session details to be announced",
-    email: "",
-    linkedin: "",
+    organization: "Youth Empowerment",
+    session: " Responsible AI, Privacy & Digital Trust",
+    email: "irfanalilashari56@gmail.com",
+    linkedin: "https://www.linkedin.com/in/irfan-ali-lashari",
     image: "/images/speakers/speaker-04.jpg",
   },
 ] as const;
