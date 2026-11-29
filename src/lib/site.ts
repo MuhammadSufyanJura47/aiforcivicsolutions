@@ -312,7 +312,7 @@ export const featuredSpeakers = [
     name: "Irfan Ali Lashari",
     role: "Guest Speaker",
     organization: "Youth Empowerment",
-    session: " Responsible AI, Privacy & Digital Trust",
+    session: "Responsible AI, Privacy & Digital Trust",
     email: "irfanalilashari56@gmail.com",
     linkedin: "https://www.linkedin.com/in/irfan-ali-lashari",
     image: "/images/speakers/speaker-04.jpg",
