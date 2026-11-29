@@ -28,11 +28,7 @@ export default function SpeakersSection() {
               <div className="speaker-image">
                 <Image
                   src={speaker.image}
-                  alt={
-                    speaker.name === "Speaker Announcement Pending"
-                      ? "Speaker announcement pending"
-                      : speaker.name
-                  }
+                  alt={speaker.name}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="speaker-img"
